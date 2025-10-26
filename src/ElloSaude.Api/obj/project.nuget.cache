@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "dgSpecHash": "ONd1yA7psaw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sando\\OneDrive\\Documentos\\Projeto Pessoais\\ClinicaProjeto\\ElloSaudeApi\\src\\ElloSaude.Api\\ElloSaude.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sando\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.3\\microsoft.aspnetcore.openapi.9.0.3.nupkg.sha512",
+    "C:\\Users\\sando\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Ocorreu um erro ao obter os dados de vulnerabilidade do pacote: Não é possível carregar o índice de serviço para a origem https://gitlab.equipeblue.com.br/api/v4/projects/14/packages/nuget/index.json."
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Ocorreu um erro ao obter os dados de vulnerabilidade do pacote: Não é possível carregar o índice de serviço para a origem https://api.nuget.org/v3/index.json."
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Ocorreu um erro ao obter os dados de vulnerabilidade do pacote: Não é possível carregar o índice de serviço para a origem https://gitlab.equipeblue.com.br/api/v4/groups/238/-/packages/nuget/index.json."
+    }
+  ]
+}
